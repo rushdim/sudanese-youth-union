@@ -1,0 +1,82 @@
+[
+  {
+    "id": "presidency",
+    "nameAr": "أمانة الرئاسة",
+    "nameEn": "Presidency Office",
+    "descAr": "تقود الاتحاد وتشرف على تنسيق كل الأمانات وتمثل الشباب أمام المجتمع والجهات الشريكة.",
+    "descEn": "Leads the union, coordinates all secretariats, and represents the youth before the community and partners.",
+    "head": "",
+    "deputy": "",
+    "icon": "seal"
+  },
+  {
+    "id": "secretary-general",
+    "nameAr": "الأمين العام",
+    "nameEn": "Secretary General",
+    "descAr": "يدير العمل التنفيذي اليومي، ويتابع تنفيذ القرارات ويوثق اجتماعات الاتحاد.",
+    "descEn": "Manages daily executive operations, follows up on decisions, and documents the union's meetings.",
+    "head": "",
+    "deputy": "",
+    "icon": "scroll"
+  },
+  {
+    "id": "gender",
+    "nameAr": "أمانة شؤون النوع",
+    "nameEn": "Gender Affairs",
+    "descAr": "تعمل على تمكين الفتيات والشابات ومعالجة قضايا النوع الاجتماعي داخل المعسكر.",
+    "descEn": "Works on empowering girls and young women and addressing gender issues within the settlement.",
+    "head": "",
+    "deputy": "",
+    "icon": "balance"
+  },
+  {
+    "id": "finance",
+    "nameAr": "أمانة المالية",
+    "nameEn": "Finance Secretariat",
+    "descAr": "تدير الموارد المالية للاتحاد وتشرف على الشفافية في الصرف والمتابعة المحاسبية.",
+    "descEn": "Manages the union's financial resources and oversees transparency in spending and accounting.",
+    "head": "",
+    "deputy": "",
+    "icon": "coin"
+  },
+  {
+    "id": "social",
+    "nameAr": "الأمانة الاجتماعية",
+    "nameEn": "Social Affairs",
+    "descAr": "تتابع القضايا الاجتماعية للشباب وتحل النزاعات وتنظم مبادرات التكافل المجتمعي.",
+    "descEn": "Follows up on youth social issues, resolves disputes, and organizes community solidarity initiatives.",
+    "head": "",
+    "deputy": "",
+    "icon": "hands"
+  },
+  {
+    "id": "sports",
+    "nameAr": "أمانة الرياضة",
+    "nameEn": "Sports Secretariat",
+    "descAr": "تنظم الدوريات والفعاليات الرياضية وتشرف على فرق كرة القدم والكرة الطائرة.",
+    "descEn": "Organizes sports leagues and events, overseeing football and volleyball teams.",
+    "head": "",
+    "deputy": "",
+    "icon": "ball"
+  },
+  {
+    "id": "media-culture",
+    "nameAr": "أمانة الإعلام والثقافة",
+    "nameEn": "Media & Culture",
+    "descAr": "توثق أنشطة الاتحاد إعلاميًا وتنظم الفعاليات الثقافية والاحتفالات الوطنية.",
+    "descEn": "Documents the union's activities and organizes cultural events and national celebrations.",
+    "head": "",
+    "deputy": "",
+    "icon": "camera"
+  },
+  {
+    "id": "education",
+    "nameAr": "الأمانة التعليمية",
+    "nameEn": "Education Secretariat",
+    "descAr": "تدعم مسيرة الشباب التعليمية وتنشر الفرص التدريبية والمنح الدراسية.",
+    "descEn": "Supports the youth's educational journey and shares training and scholarship opportunities.",
+    "head": "",
+    "deputy": "",
+    "icon": "book"
+  }
+]

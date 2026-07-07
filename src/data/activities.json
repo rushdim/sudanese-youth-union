@@ -1,0 +1,38 @@
+[
+  {
+    "id": "independence-day",
+    "titleAr": "احتفالية عيد الاستقلال السوداني",
+    "titleEn": "Sudanese Independence Day Celebration",
+    "category": "ثقافي",
+    "categoryEn": "Cultural",
+    "descAr": "احتفال جامع لكل عائلات المعسكر بذكرى استقلال السودان، شمل عروضًا ثقافية وأناشيد وطنية وكلمات لشباب الاتحاد.",
+    "descEn": "A gathering for camp families to mark Sudan's independence anniversary, featuring cultural performances, national songs, and youth speeches."
+  },
+  {
+    "id": "football-league",
+    "titleAr": "دوري كرة القدم",
+    "titleEn": "Football League",
+    "category": "رياضي",
+    "categoryEn": "Sports",
+    "descAr": "دوري تنافسي بين فرق الكلاسترات المختلفة نظمته أمانة الرياضة لتعزيز الروح الرياضية والانضباط بين الشباب.",
+    "descEn": "A competitive league between cluster teams organized by the Sports Secretariat to build sportsmanship and discipline among youth."
+  },
+  {
+    "id": "volleyball-league",
+    "titleAr": "دوري الكرة الطائرة",
+    "titleEn": "Volleyball League",
+    "category": "رياضي",
+    "categoryEn": "Sports",
+    "descAr": "منافسة رياضية بمشاركة فرق من عدة كلاسترات، أتاحت فرصة تفاعل ورياضة جماعية منظمة.",
+    "descEn": "A sports competition with teams from several clusters, providing structured group activity and interaction."
+  },
+  {
+    "id": "youth-dialogue",
+    "titleAr": "جلسة حوار الشباب",
+    "titleEn": "Youth Dialogue Session",
+    "category": "مجتمعي",
+    "categoryEn": "Community",
+    "descAr": "جلسة نقاشية مفتوحة تناولت قضايا الشباب، من فرص التعليم إلى التحديات النفسية والاجتماعية داخل المعسكر.",
+    "descEn": "An open discussion session addressing youth issues, from education opportunities to psychological and social challenges within the settlement."
+  }
+]

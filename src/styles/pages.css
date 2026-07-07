@@ -1,0 +1,143 @@
+.section { padding: 50px 0; }
+.section-head { text-align: center; max-width: 640px; margin: 0 auto 36px; }
+.section-head h2 { font-size: clamp(1.5rem, 4vw, 2rem); color: var(--color-green); margin: 8px 0 12px; }
+
+/* ---- Hero ---- */
+.hero {
+  padding: 64px 0 30px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+.hero-title { font-size: clamp(2.2rem, 6vw, 3.6rem); color: var(--color-green); margin: 12px 0 18px; }
+.hero-title .accent { color: var(--color-clay); }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 26px; }
+
+.hero-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hero-badge-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.hero-badge-num { font-family: var(--font-display); font-weight: 900; font-size: 1.8rem; color: var(--color-clay); }
+.hero-badge-label { font-size: 0.85rem; color: var(--color-ink-soft); font-weight: 600; }
+
+@media (max-width: 860px) {
+  .hero-inner { grid-template-columns: 1fr; }
+}
+
+/* ---- Grids ---- */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+@media (max-width: 900px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+
+/* ---- Department card ---- */
+.dept-card { display: flex; flex-direction: column; gap: 14px; }
+.dept-card-top { display: flex; align-items: center; gap: 14px; }
+.dept-card h3 { font-size: 1.05rem; color: var(--color-green); }
+.dept-people { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; border-top: 1px dashed var(--color-line); padding-top: 12px; }
+.dept-person { display: flex; justify-content: space-between; font-size: 0.85rem; }
+.dept-person b { color: var(--color-ink); }
+.dept-person span { color: var(--color-ink-soft); font-family: var(--font-mono); font-size: 0.78rem; }
+
+/* ---- Offices / clusters ---- */
+.cluster-select {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.cluster-select select {
+  font-family: var(--font-body);
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 2px solid var(--color-green);
+  background: var(--color-bg-card);
+  color: var(--color-green);
+  font-size: 0.95rem;
+}
+.cluster-panel {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: 30px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.cluster-panel h3 { color: var(--color-green); font-size: 1.3rem; margin-bottom: 6px; }
+.cluster-secretariat-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.cluster-secretariat-list li { list-style: none; padding: 10px 14px; background: var(--color-bg); border-radius: 8px; font-size: 0.88rem; font-weight: 600; }
+@media (max-width: 560px) { .cluster-secretariat-list { grid-template-columns: 1fr; } }
+
+/* ---- Activities ---- */
+.filter-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
+.filter-chip {
+  border: 2px solid var(--color-line);
+  background: transparent;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+}
+.filter-chip.active { border-color: var(--color-clay); color: var(--color-clay); background: rgba(181,72,43,0.08); }
+
+.activity-card { display: flex; flex-direction: column; gap: 10px; }
+.activity-media {
+  height: 150px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--color-green), var(--color-green-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.5);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+.activity-card h3 { font-size: 1.05rem; color: var(--color-ink); }
+
+/* ---- Opportunities ---- */
+.opp-card { display: flex; flex-direction: column; gap: 10px; }
+.opp-card h3 { font-size: 1.05rem; color: var(--color-green); }
+.opp-note {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+  margin-top: 30px;
+}
+
+/* ---- Contact ---- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+form.contact-form { display: flex; flex-direction: column; gap: 14px; }
+form.contact-form label { font-size: 0.85rem; font-weight: 700; color: var(--color-ink); }
+form.contact-form input,
+form.contact-form textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--color-line);
+  background: var(--color-bg-card);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--color-ink);
+}
+form.contact-form textarea { min-height: 120px; resize: vertical; }
+@media (max-width: 780px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* ---- About ---- */
+.about-block { max-width: 760px; margin: 0 auto 30px; }
+.about-block h2 { color: var(--color-green); font-size: 1.4rem; margin-bottom: 10px; }

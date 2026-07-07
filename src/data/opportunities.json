@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sample-scholarship",
+    "titleAr": "منح دراسية دولية",
+    "titleEn": "International Scholarships",
+    "typeAr": "منحة",
+    "typeEn": "Scholarship",
+    "descAr": "تنشر الأمانة التعليمية هنا فرص المنح الدراسية المتاحة للشباب مع مواعيد التقديم وشروط الأهلية.",
+    "descEn": "The Education Secretariat posts available scholarship opportunities here with deadlines and eligibility criteria."
+  },
+  {
+    "id": "sample-training",
+    "titleAr": "دورات وتدريبات مهنية",
+    "titleEn": "Vocational Trainings",
+    "typeAr": "تدريب",
+    "typeEn": "Training",
+    "descAr": "فرص تدريبية من منظمات شريكة تُحدَّث دوريًا هنا لخدمة تطور الشباب المهني.",
+    "descEn": "Training opportunities from partner organizations, updated regularly to support youth professional development."
+  }
+]

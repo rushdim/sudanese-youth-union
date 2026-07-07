@@ -1,0 +1,9 @@
+[
+  { "id": "cluster-1", "nameAr": "الكلاستر الأول", "nameEn": "Cluster 1", "coordinator": "" },
+  { "id": "cluster-2", "nameAr": "الكلاستر الثاني", "nameEn": "Cluster 2", "coordinator": "" },
+  { "id": "cluster-3", "nameAr": "الكلاستر الثالث", "nameEn": "Cluster 3", "coordinator": "" },
+  { "id": "cluster-4", "nameAr": "الكلاستر الرابع", "nameEn": "Cluster 4", "coordinator": "" },
+  { "id": "cluster-5", "nameAr": "الكلاستر الخامس", "nameEn": "Cluster 5", "coordinator": "" },
+  { "id": "cluster-6", "nameAr": "الكلاستر السادس", "nameEn": "Cluster 6", "coordinator": "" },
+  { "id": "cluster-7", "nameAr": "الكلاستر السابع", "nameEn": "Cluster 7", "coordinator": "" }
+]

@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "departments": "Departments",
+    "offices": "Offices",
+    "activities": "Activities",
+    "opportunities": "Opportunities",
+    "contact": "Contact"
+  },
+  "home": {
+    "eyebrow": "Kiryandongo Settlement — Uganda",
+    "titleLine1": "Sudanese Youth",
+    "titleLine2": "Union",
+    "subtitle": "An organized youth voice inside the settlement, working voluntarily to solve youth issues and serve the community in education, sports, culture, and social affairs.",
+    "ctaDepartments": "Explore the Departments",
+    "ctaContact": "Get in Touch",
+    "statDepartments": "Departments",
+    "statClusters": "Clusters",
+    "statActivities": "Documented Activities",
+    "missionTitle": "Why We Work",
+    "missionBody": "We believe youth can organize themselves and serve their community even in the hardest conditions. The Union is a purely voluntary space, bringing together youth energy across every cluster of the settlement under one clear structure.",
+    "previewDepartments": "Departments",
+    "previewActivities": "Recent Activities",
+    "viewAll": "View All"
+  },
+  "about": {
+    "title": "About Us",
+    "visionTitle": "Vision",
+    "visionBody": "An organized, effective Sudanese youth community inside Kiryandongo settlement, leading self-development and protecting youth interests.",
+    "missionTitle": "Mission",
+    "missionBody": "Organizing youth volunteer work through specialized secretariats, solving youth issues, and serving the community in education, sports, culture, social affairs, and gender affairs.",
+    "structureTitle": "How We Work",
+    "structureBody": "The Union is led by a central office of eight secretariats and their deputies, branching into smaller offices with the same structure in every cluster of the settlement, ensuring volunteer work reaches all youth wherever they are."
+  },
+  "departments": {
+    "title": "Departments",
+    "subtitle": "The Union's central structure — each secretariat is responsible for a specific area of community service.",
+    "head": "Head",
+    "deputy": "Deputy",
+    "tbd": "Vacant — to be assigned"
+  },
+  "offices": {
+    "title": "Cluster Offices",
+    "subtitle": "Every cluster in the settlement has a small youth office following the same secretariat structure as the central office.",
+    "selectCluster": "Select a Cluster",
+    "coordinator": "Cluster Coordinator",
+    "sameStructure": "This office follows the same eight secretariats as the central office."
+  },
+  "activities": {
+    "title": "Activities & Events",
+    "subtitle": "A record of the Union's key sports, cultural, and community events.",
+    "filterAll": "All"
+  },
+  "opportunities": {
+    "title": "Opportunities",
+    "subtitle": "Educational and training opportunities shared by the Education Secretariat with settlement youth as they arise.",
+    "note": "This section is updated regularly — follow us for the latest opportunities."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "For any inquiry or suggestion, we'd love to hear from you.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "social": "Follow Us"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "location": "Kiryandongo Settlement, Uganda"
+  }
+}
